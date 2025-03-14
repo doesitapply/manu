@@ -1,0 +1,16 @@
+{
+  "use_openmanus": true,
+  "fallback_preference": ["api", "mock", "enhanced_local"],
+  "api_settings": {
+    "base_url": "https://api.openmanus.com",
+    "timeout_seconds": 30,
+    "max_retries": 3
+  },
+  "mock_settings": {
+    "response_style": "detailed",
+    "include_citations": true
+  },
+  "enhanced_local_settings": {
+    "knowledge_base_path": "legal_knowledge_base.json"
+  }
+} 

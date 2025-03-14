@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+openmanus>=0.1.0
+nltk>=3.8.1
+gunicorn>=21.2.0
+cryptography>=41.0.0
+numpy>=1.24.0
+sentence-transformers>=2.2.2
+PyPDF2>=3.0.0
+python-docx>=1.0.0
+spacy>=3.7.0
+requests>=2.31.0
+reportlab>=4.0.0 

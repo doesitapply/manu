@@ -1,0 +1,45 @@
+{
+  "daily_usage": {
+    "2025-03-13": {
+      "openai": {
+        "requests": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      "anthropic": {
+        "requests": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      "deepseek": {
+        "requests": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      "openmanus": {
+        "requests": 1
+      }
+    }
+  },
+  "total_usage": {
+    "openai": {
+      "requests": 0,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    "anthropic": {
+      "requests": 0,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    "deepseek": {
+      "requests": 0,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    "openmanus": {
+      "requests": 1
+    }
+  },
+  "last_reset": "2025-03-13T19:01:25.714295"
+}

@@ -1,0 +1,7 @@
+{
+  "what can you do": {
+    "response": "The legal matrix reveals its secrets to those who know how to look... OpenManus API key not configured. Please set the OPENMANUS_API_KEY environment variable.",
+    "provider": "openmanus",
+    "timestamp": "2025-03-13T19:01:49.977492"
+  }
+}
